@@ -1,0 +1,25 @@
+Day,Start,End,Subject,Lecturer,LecturerID,Room,Topics,Duration (minutes)
+Monday,09:00,10:00,Mathematics,Dr. Sarah Smith,L001,Room 101,"Calculus, Linear Algebra",60
+Monday,10:00,11:00,Computer Science,Dr. Emily Chen,L003,Room 102,"Algorithms, Data Structures",60
+Monday,11:00,12:00,Biology,Dr. Lisa Martinez,L007,Lab 1,"Cell Biology, Genetics",60
+Monday,13:00,14:00,English Literature,Ms. Jennifer Wilson,L005,Room 103,"Poetry, Prose",60
+Tuesday,09:00,10:00,Physics,Prof. John Anderson,L002,Lab 2,"Mechanics, Thermodynamics",60
+Tuesday,10:00,11:00,Chemistry,Dr. Michael Brown,L004,Lab 3,"Organic Chemistry",60
+Tuesday,11:00,12:00,History,Prof. Robert Davis,L006,Room 104,"World History",60
+Wednesday,09:00,10:00,Mathematics,Dr. Sarah Smith,L001,Room 101,"Statistics",60
+Wednesday,10:00,11:00,Computer Science,Dr. Emily Chen,L003,Room 102,"Programming",60
+Wednesday,11:00,12:00,English Literature,Ms. Jennifer Wilson,L005,Room 103,"Drama",60
+Wednesday,13:00,14:00,Economics,Dr. James Taylor,L008,Room 105,"Microeconomics",60
+Thursday,09:00,10:00,Physics,Prof. John Anderson,L002,Lab 2,"Optics",60
+Thursday,10:00,11:00,Chemistry,Dr. Michael Brown,L004,Lab 3,"Inorganic Chemistry",60
+Thursday,11:00,12:00,Biology,Dr. Lisa Martinez,L007,Lab 1,"Ecology",60
+Friday,09:00,10:00,Mathematics,Dr. Sarah Smith,L001,Room 101,"Calculus Review",60
+Friday,10:00,11:00,Computer Science,Dr. Emily Chen,L003,Room 102,"Data Structures",60
+Friday,11:00,12:00,History,Prof. Robert Davis,L006,Room 104,"Modern History",60
+Friday,13:00,14:00,Economics,Dr. James Taylor,L008,Room 105,"Macroeconomics",60
+
+
+UNSCHEDULED ITEMS
+Item,Reason
+Mathematics (1 hour remaining),Insufficient time slots available for the remaining 1 hour
+Computer Science (2 hours remaining),Could not find suitable slots without lecturer conflicts

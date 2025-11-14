@@ -1,0 +1,9 @@
+Subject,Lecturer,LecturerID,Class,WeeklyHours,Priority,PreferredDays,Topics
+Mathematics,Dr. Sarah Smith,L001,CSE-A,5,high,"Monday,Wednesday,Friday","Calculus,Linear Algebra,Statistics"
+Physics,Prof. John Anderson,L002,CSE-A,4,high,"Tuesday,Thursday","Mechanics,Thermodynamics,Optics"
+Computer Science,Dr. Emily Chen,L003,CSE-A,6,high,"Monday,Wednesday,Friday","Algorithms,Data Structures,Programming"
+Chemistry,Dr. Michael Brown,L004,CSE-B,4,medium,"Tuesday,Thursday","Organic Chemistry,Inorganic Chemistry"
+English Literature,Ms. Jennifer Wilson,L005,CSE-B,3,medium,"Monday,Wednesday","Poetry,Prose,Drama"
+History,Prof. Robert Davis,L006,ECE-A,3,medium,"Tuesday,Friday","World History,Modern History"
+Biology,Dr. Lisa Martinez,L007,ECE-A,4,high,"Monday,Thursday","Cell Biology,Genetics,Ecology"
+Economics,Dr. James Taylor,L008,ECE-B,3,low,"Wednesday,Friday","Microeconomics,Macroeconomics"
